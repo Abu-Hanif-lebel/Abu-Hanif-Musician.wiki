@@ -1,0 +1,4 @@
+Welcome to the Abu-Hanif-Musician wiki!
+Abu Hanif is a Bangladeshi singer, music composer and soundtrack producer based in Bangladesh. Abu comes from a musical background. At a young age, he has already involved in several projects in creating soundtracks and music production. he loved the songs especially songs with strong bass and kicks.
+So he decided to design his own music tracks. at the beginning it was difficult for him to learn the design of melody and music He sometimes spent late nights learning and creating them. Indeed, he completed one of his music.
+He is interested in doing music alongside his academic period. his main objective is to provide the best musical experience that everyone can hear on the major platforms and to promote his name to be known to people.
